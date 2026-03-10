@@ -62,7 +62,15 @@ https://www.tooplate.com/view/2095-level
                                   </li>
                                 </ul>
                             </div>                            
-                        </nav>            
+                        </nav>      
+                        <div style="background:white; padding:20px; margin:20px;">
+                            <h2>Pozdrav</h2>
+
+                            <input type="text" id="meno" placeholder="Zadaj meno">
+                            <button onclick="pozdrav()">Pozdraviť</button>
+
+                            <p id="vysledok"></p>
+                        </div>      
                     </div>
                 </div>
             </div>
@@ -521,18 +529,5 @@ https://www.tooplate.com/view/2095-level
             });
 
         </script>             
-<h2>Pozdrav</h2>
-
-<input type="text" id="meno" placeholder="Zadaj meno">
-<button onclick="pozdrav()">Pozdraviť</button>
-
-<p id="vysledok"></p>
-
-<script>
-function pozdrav(){
- let meno = document.getElementById("meno").value;
- document.getElementById("vysledok").innerHTML = "Ahoj " + meno;
-}
-</script>
 </body>
 </html>
